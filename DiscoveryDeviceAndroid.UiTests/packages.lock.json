@@ -24,70 +24,72 @@
       },
       "Microsoft.VisualStudio.Extensibility.JsonGenerators.Sdk": {
         "type": "Direct",
-        "requested": "[17.14.2098, )",
-        "resolved": "17.14.2098",
-        "contentHash": "eFHnsURyLYJd3gob00S4TFeQSSWNYY4BGu24khYbg/cNZvSUZu84KvhGp0u9X2H+CAhFO8a0/UWuMzDimiXYtA=="
+        "requested": "[18.13.1091, )",
+        "resolved": "18.13.1091",
+        "contentHash": "1PYjIO3vv4a39aF/3a9yXtnQlsMJQx4Cib0ri/3gY7wgU8qvC7UMPq6PHKSpNwv90p0ysswhJIZvBz6EoGpGcQ=="
       },
       "Microsoft.VisualStudio.Extensibility.Sdk": {
         "type": "Direct",
-        "requested": "[17.14.40608, )",
-        "resolved": "17.14.40608",
-        "contentHash": "q65I9XIlnYl1HXNMg25LI5kVww9PsZSE+33JYkeM2jU2zuUUsI+5VT8StISyUcGtNMj9afhOecPuMOgze22QfQ==",
+        "requested": "[18.13.1091, )",
+        "resolved": "18.13.1091",
+        "contentHash": "2zLBzltJdJv4WQbCIAH+MKnJl96Xo8lgBFvpIaVYkNy2c1Bn0tHzYQ+nacDv2K0qlcvZCtkjWMaGx9z2+1l18w==",
         "dependencies": {
-          "MessagePack": "2.5.198",
-          "MessagePack.Annotations": "2.5.198",
-          "Microsoft.Bcl.AsyncInterfaces": "9.0.0",
-          "Microsoft.Extensions.DependencyInjection": "9.0.0",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.0",
-          "Microsoft.NET.StringTools": "17.14.23",
-          "Microsoft.ServiceHub.Analyzers": "4.8.55",
-          "Microsoft.ServiceHub.Framework": "4.8.55",
-          "Microsoft.ServiceHub.Resources": "4.6.2052",
-          "Microsoft.VisualStudio.Composition": "17.13.41",
-          "Microsoft.VisualStudio.Composition.Analyzers": "17.13.41",
-          "Microsoft.VisualStudio.CoreUtility": "17.14.275",
-          "Microsoft.VisualStudio.Extensibility": "17.14.2098",
-          "Microsoft.VisualStudio.Extensibility.Contracts": "17.14.2098",
-          "Microsoft.VisualStudio.Extensibility.Editor.Contracts": "17.14.275",
-          "Microsoft.VisualStudio.Extensibility.Framework": "17.14.2098",
-          "Microsoft.VisualStudio.Extensibility.JsonGenerators.Sdk": "17.14.2098",
-          "Microsoft.VisualStudio.ProjectSystem.Query": "17.14.145",
+          "MessagePack": "2.5.307",
+          "MessagePack.Annotations": "2.5.307",
+          "Microsoft.Bcl.AsyncInterfaces": "10.0.14",
+          "Microsoft.Bcl.HashCode": "6.0.0",
+          "Microsoft.Extensions.DependencyInjection": "10.0.14",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.14",
+          "Microsoft.IO.Redist": "6.1.0",
+          "Microsoft.NET.StringTools": "18.7.1",
+          "Microsoft.ServiceHub.Analyzers": "4.11.220",
+          "Microsoft.ServiceHub.Framework": "4.11.220",
+          "Microsoft.VisualStudio.Composition": "18.9.99",
+          "Microsoft.VisualStudio.Composition.Analyzers": "18.9.99",
+          "Microsoft.VisualStudio.CoreUtility": "18.13.67",
+          "Microsoft.VisualStudio.Extensibility": "18.13.1091",
+          "Microsoft.VisualStudio.Extensibility.Contracts": "18.13.1091",
+          "Microsoft.VisualStudio.Extensibility.Editor.Contracts": "18.13.67",
+          "Microsoft.VisualStudio.Extensibility.Framework": "18.13.1091",
+          "Microsoft.VisualStudio.Extensibility.JsonGenerators.Sdk": "18.13.1091",
+          "Microsoft.VisualStudio.ProjectSystem.Query": "18.13.43",
           "Microsoft.VisualStudio.RemoteControl": "16.3.52",
-          "Microsoft.VisualStudio.RpcContracts": "17.14.20",
-          "Microsoft.VisualStudio.Telemetry": "17.14.18",
-          "Microsoft.VisualStudio.Threading": "17.14.15",
-          "Microsoft.VisualStudio.Threading.Analyzers": "17.14.15",
-          "Microsoft.VisualStudio.Threading.Only": "17.14.15",
-          "Microsoft.VisualStudio.Utilities.Internal": "16.3.90",
-          "Microsoft.VisualStudio.Validation": "17.8.8",
+          "Microsoft.VisualStudio.RpcContracts": "18.13.1091",
+          "Microsoft.VisualStudio.Telemetry": "18.4.50",
+          "Microsoft.VisualStudio.Threading": "18.13.4",
+          "Microsoft.VisualStudio.Threading.Analyzers": "18.13.4",
+          "Microsoft.VisualStudio.Threading.Only": "18.13.4",
+          "Microsoft.VisualStudio.Utilities": "18.13.1091",
+          "Microsoft.VisualStudio.Utilities.Internal": "16.3.170",
+          "Microsoft.VisualStudio.Validation": "18.7.19",
           "Microsoft.Win32.Registry": "5.0.0",
-          "Nerdbank.Streams": "2.12.87",
-          "Newtonsoft.Json": "13.0.3",
-          "StreamJsonRpc": "2.22.23",
-          "System.Buffers": "4.6.0",
-          "System.Collections.Immutable": "9.0.0",
-          "System.ComponentModel.Composition": "9.0.0",
-          "System.Composition": "9.0.0",
-          "System.Composition.AttributedModel": "9.0.0",
-          "System.Composition.Convention": "9.0.0",
-          "System.Composition.Hosting": "9.0.0",
-          "System.Composition.Runtime": "9.0.0",
-          "System.Composition.TypedParts": "9.0.0",
-          "System.Diagnostics.DiagnosticSource": "9.0.0",
-          "System.IO.FileSystem.AccessControl": "5.0.0",
-          "System.IO.Pipelines": "9.0.0",
-          "System.Memory": "4.6.0",
-          "System.Numerics.Vectors": "4.6.0",
-          "System.Reflection.Metadata": "9.0.0",
-          "System.Runtime.CompilerServices.Unsafe": "6.1.0",
-          "System.Security.AccessControl": "6.0.0",
-          "System.Security.Cryptography.ProtectedData": "9.0.0",
+          "Nerdbank.MessagePack": "1.3.88",
+          "Nerdbank.Streams": "2.13.16",
+          "Newtonsoft.Json": "13.0.4",
+          "PolyType": "1.4.1",
+          "StreamJsonRpc": "2.26.154",
+          "System.Buffers": "4.6.1",
+          "System.Collections.Immutable": "10.0.14",
+          "System.ComponentModel.Composition": "10.0.14",
+          "System.Composition": "10.0.14",
+          "System.Composition.AttributedModel": "10.0.14",
+          "System.Composition.Convention": "10.0.14",
+          "System.Composition.Hosting": "10.0.14",
+          "System.Composition.Runtime": "10.0.14",
+          "System.Composition.TypedParts": "10.0.14",
+          "System.Diagnostics.DiagnosticSource": "10.0.14",
+          "System.IO.Pipelines": "10.0.14",
+          "System.Memory": "4.6.3",
+          "System.Numerics.Vectors": "4.6.1",
+          "System.Reflection.Metadata": "10.0.14",
+          "System.Runtime.CompilerServices.Unsafe": "6.1.2",
+          "System.Security.AccessControl": "6.0.1",
           "System.Security.Principal.Windows": "5.0.0",
-          "System.Text.Encodings.Web": "9.0.0",
-          "System.Text.Json": "9.0.0",
-          "System.Threading.AccessControl": "9.0.0",
-          "System.Threading.Tasks.Dataflow": "9.0.0",
-          "System.Threading.Tasks.Extensions": "4.6.0"
+          "System.Text.Encodings.Web": "10.0.14",
+          "System.Text.Json": "10.0.14",
+          "System.Threading.Tasks.Dataflow": "10.0.14",
+          "System.Threading.Tasks.Extensions": "4.6.3",
+          "System.ValueTuple": "4.6.2"
         }
       },
       "QRCoder": {
@@ -129,39 +131,48 @@
       },
       "Microsoft.Bcl.AsyncInterfaces": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "owmu2Cr3IQ8yQiBleBHlGk8dSQ12oaF2e7TpzwJKEl4m84kkZJjEY1n33L67Y3zM5jPOjmmbdHjbfiL0RqcMRQ=="
+        "resolved": "10.0.14",
+        "contentHash": "HCu9NbiXDh9++j4eRNRHCOiKPw/7I5UEJlFIRaDM3v0+ttZaH8p8rjxSWfNgP2cGv5JAa4EZnmc/nlcUOTFlpA=="
+      },
+      "Microsoft.Bcl.HashCode": {
+        "type": "Transitive",
+        "resolved": "6.0.0",
+        "contentHash": "GI4jcoi6eC9ZhNOQylIBaWOQjyGaR8T6N3tC1u8p3EXfndLCVNNWa+Zp+ocjvvS3kNBN09Zma2HXL0ezO0dRfw=="
       },
       "Microsoft.CodeCoverage": {
         "type": "Transitive",
         "resolved": "17.14.1",
         "contentHash": "pmTrhfFIoplzFVbhVwUquT+77CbGH+h4/3mBpdmIlYtBi9nAB+kKI6dN3A/nV4DFi3wLLx/BlHIPK+MkbQ6Tpg=="
       },
-      "Microsoft.CSharp": {
-        "type": "Transitive",
-        "resolved": "4.7.0",
-        "contentHash": "pTj+D3uJWyN3My70i2Hqo+OXixq3Os2D1nJ2x92FFo6sk8fYS1m1WLNTs0Dc1uPaViH0YvEEwvzddQ7y4rhXmA=="
-      },
       "Microsoft.Extensions.DependencyInjection": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "MCPrg7v3QgNMr0vX4vzRXvkNGgLg8vKWX0nKCWUxu2uPyMsaRgiRc1tHBnbTcfJMhMKj2slE/j2M9oGkd25DNw==",
+        "resolved": "10.0.14",
+        "contentHash": "2LzcuVjemeXR+WdY9wGIr8iGb7fYsDAit+IScxXX2XJnX0b++mWcE/WO6fEGIqhdMfSQM2ZS5JGMHYZix7YXZg==",
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.0"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.14"
         }
       },
       "Microsoft.Extensions.DependencyInjection.Abstractions": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "+6f2qv2a3dLwd5w6JanPIPs47CxRbnk+ZocMJUhv9NxP88VlOcJYZs9jY+MYSjxvady08bUZn6qgiNh7DadGgg=="
+        "resolved": "10.0.14",
+        "contentHash": "QtpQzuSZVyTPCuHW058yCs9Nj0394uUkNyFHS813nOmK9UgUdBdaprJ5PPsBgsQIpxADTsTkbaMMonykem6qdw=="
+      },
+      "Microsoft.IO.Redist": {
+        "type": "Transitive",
+        "resolved": "6.1.0",
+        "contentHash": "pTYqyiu9nLeCXROGjKnnYTH9v3yQNgXj3t4v7fOWwh9dgSBIwZbiSi8V76hryG2CgTjUFU+xu8BXPQ122CwAJg==",
+        "dependencies": {
+          "System.Buffers": "4.6.0",
+          "System.Memory": "4.6.0"
+        }
       },
       "Microsoft.NET.StringTools": {
         "type": "Transitive",
-        "resolved": "17.14.23",
-        "contentHash": "ZICz/giMoujjpq9Qy4kaLvOb+MVCy3vMRF5Mp2wEgfOUo1ZnJpU1YEL+LxvzyMI9/WMJ8Y2jF4EHuIV32v1PnA==",
+        "resolved": "18.7.1",
+        "contentHash": "OhuO9c4ZqYBaqB7INwOpDLa7wX0VkR2T3MhjUSsPebLvZi0/Z7QzeeD5uiINd9L9Wev+EwvNUiF3N2hWVtdFPQ==",
         "dependencies": {
-          "System.Memory": "4.6.0",
-          "System.Runtime.CompilerServices.Unsafe": "6.1.0"
+          "System.Memory": "4.6.3",
+          "System.Runtime.CompilerServices.Unsafe": "6.1.2"
         }
       },
       "Microsoft.NETCore.Platforms": {
@@ -169,35 +180,25 @@
         "resolved": "5.0.0",
         "contentHash": "VyPlqzH2wavqquTcYpkIIAQ6WdenuKoFN0BdYBbCWsclXacSOHNQn66Gt4z5NBqEYW0FAPm5rlvki9ZiCij5xQ=="
       },
-      "Microsoft.NETCore.Targets": {
-        "type": "Transitive",
-        "resolved": "1.1.0",
-        "contentHash": "aOZA3BWfz9RXjpzt0sRJJMjAscAUm3Hoa4UWAfceV9UTYxgwZ1lZt5nO2myFf+/jetYQo4uTP7zS8sJY67BBxg=="
-      },
       "Microsoft.ServiceHub.Analyzers": {
         "type": "Transitive",
-        "resolved": "4.8.55",
-        "contentHash": "BrJ18egJTVcSQ8AjvDiW3bBlLGr/tLQ0vW0OrTMdZ0Jm9ML8zJv9BGvRaUeHwaYZT1VYgmE5A4tIHAk1R5oYiQ=="
+        "resolved": "4.11.220",
+        "contentHash": "K8SzDHjHrXQ1NBdlUOe7oH7Wgfpu/cJSFhd2b/8zobKqMt8WIoZsuo6Ze/G3mbWkZGixsHTq5mEZGIubqwfXHw=="
       },
       "Microsoft.ServiceHub.Framework": {
         "type": "Transitive",
-        "resolved": "4.8.55",
-        "contentHash": "AZCNlrMnQwaHVPrsm8jtAhbXl2xOJl9YAUZPVsb0g42j5a6+3z4Ur4DN7f6ceZbAtKXpYVcirBl+yfVsxzayXg==",
+        "resolved": "4.11.220",
+        "contentHash": "c9oJq39ryL5rBIYrAh84597TfBF73jjxBqoL/djbfoZ3R9Y89nUvKhD4Rk/0yBFVS8C8qV3Lf3WhxUZACq8oNQ==",
         "dependencies": {
-          "Microsoft.ServiceHub.Analyzers": "4.8.55",
-          "Microsoft.VisualStudio.Composition": "17.12.20",
-          "Microsoft.VisualStudio.Threading": "17.13.2",
-          "Microsoft.VisualStudio.Validation": "17.8.8",
-          "Nerdbank.Streams": "2.11.86",
-          "StreamJsonRpc": "2.21.10",
-          "System.Collections.Immutable": "8.0.0",
-          "System.Text.Json": "8.0.5"
+          "MessagePack": "2.5.307",
+          "Microsoft.ServiceHub.Analyzers": "4.11.220",
+          "Microsoft.VisualStudio.Composition": "18.9.63",
+          "Microsoft.VisualStudio.Validation": "18.7.19",
+          "Nerdbank.Streams": "2.13.16",
+          "StreamJsonRpc": "2.26.150",
+          "System.Collections.Immutable": "10.0.10",
+          "System.Text.Json": "10.0.10"
         }
-      },
-      "Microsoft.ServiceHub.Resources": {
-        "type": "Transitive",
-        "resolved": "4.6.2052",
-        "contentHash": "vIE0+m7FoCioF1b24hpv3EicdZlDGNdNexAK5Cr1Q81Ek/04YEi5mvJ03jXYFS0QbqHBbHNgCRsvmvPUtYDxKw=="
       },
       "Microsoft.TestPlatform.ObjectModel": {
         "type": "Transitive",
@@ -218,130 +219,196 @@
       },
       "Microsoft.VisualStudio.Composition": {
         "type": "Transitive",
-        "resolved": "17.13.41",
-        "contentHash": "ZgOA1MXLNNTcfBB2BkFCw8eSeLJIJQDWQMXmUJ9uBJwtA16O8tLSjbAJqq264sSUgY7mBronqVZ2CfZ7p3Dz5w==",
+        "resolved": "18.9.99",
+        "contentHash": "2d7qvnAWH1VU3n/Dbwmw1xIasvOUlaR7D44Ol3cMv4kX7PZaXj8E8HjDKDXCAyiJ7RR/LT0+jlJgSppNK6E9mg==",
         "dependencies": {
-          "MessagePack": "2.5.192",
-          "Microsoft.VisualStudio.Composition.Analyzers": "17.13.41",
-          "Microsoft.VisualStudio.Validation": "17.8.8",
-          "System.ComponentModel.Composition": "8.0.0",
-          "System.Composition": "8.0.0",
-          "System.Composition.AttributedModel": "8.0.0"
+          "Microsoft.VisualStudio.Composition.Analyzers": "18.9.99",
+          "Microsoft.VisualStudio.Threading.Only": "18.7.23",
+          "Microsoft.VisualStudio.Validation": "17.13.22",
+          "Nerdbank.MessagePack": "1.3.88",
+          "System.ComponentModel.Composition": "10.0.10",
+          "System.Composition": "10.0.10",
+          "System.Composition.AttributedModel": "10.0.10"
         }
       },
       "Microsoft.VisualStudio.Composition.Analyzers": {
         "type": "Transitive",
-        "resolved": "17.13.41",
-        "contentHash": "VwmY1nUE8UPuQm2MlCM/nNVgYg+EtR2nw+pVtNL7cfv8IO32iye3ZLWPmbGG+OLYQFjoJDJNH4WEGDJZ7F1TaA=="
+        "resolved": "18.9.99",
+        "contentHash": "9ssUsiz4Rbpdv2rHINF6uf0YF+ML5iZ/AN6G/rfHwRRVMcypj/Bo+HVMohNJZ4dV2ucUSyR/LP60Yf5bA7RrvA=="
       },
       "Microsoft.VisualStudio.CoreUtility": {
         "type": "Transitive",
-        "resolved": "17.14.275",
-        "contentHash": "nhETA2Pp0zvt57o1WfQH0ZwSHUc9uCqHr9xtYdpTybCg6/8/fX+eVKRdDTbRsOGzqdaOiDdXReklJVLaM9DjgA==",
+        "resolved": "18.13.67",
+        "contentHash": "tXaeqG5GYQ/qn0Eh+n9kfbI26pOUsfWA17CjlqVd7HmKg5ZlefRkj4jyP8khT537Y8Nsy/Kzii5fX3oUPLSblQ==",
         "dependencies": {
-          "Microsoft.VisualStudio.Threading": "17.13.2",
-          "Microsoft.VisualStudio.Threading.Analyzers": "17.13.2",
-          "Microsoft.VisualStudio.Validation": "17.8.8",
-          "System.Collections.Immutable": "8.0.0",
-          "System.ComponentModel.Composition": "8.0.0",
-          "System.Runtime.CompilerServices.Unsafe": "6.0.0"
+          "Microsoft.VisualStudio.Composition": "18.9.55",
+          "Microsoft.VisualStudio.Threading": "18.13.4",
+          "Microsoft.VisualStudio.Threading.Analyzers": "18.13.4",
+          "Microsoft.VisualStudio.Validation": "18.7.19",
+          "Nerdbank.MessagePack": "1.2.34",
+          "System.Collections.Immutable": "10.0.10",
+          "System.ComponentModel.Composition": "10.0.10",
+          "System.Runtime.CompilerServices.Unsafe": "6.1.2"
         }
       },
       "Microsoft.VisualStudio.Extensibility": {
         "type": "Transitive",
-        "resolved": "17.14.2098",
-        "contentHash": "wsVVbnt9oOUe3HwcKyAJAPIefHiqdBOPKmyfCHGW/+6lTmoLur31h2b9Kxxpjea59CUfN0lKDbnF+pPPVnSjqw==",
+        "resolved": "18.13.1091",
+        "contentHash": "tap+sGsmBzqJlgfwPyn9SFFVRqBXhlWUL6MfCezv+OmeK9IX98n00lf6N8SIP60ePIGmHDqsScU297abxwVsCQ==",
         "dependencies": {
-          "MessagePack": "2.5.192",
-          "MessagePack.Annotations": "2.5.192",
-          "Microsoft.Extensions.DependencyInjection": "8.0.1",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
-          "Microsoft.ServiceHub.Framework": "4.8.47",
-          "Microsoft.VisualStudio.Extensibility.Contracts": "17.14.2098",
-          "Microsoft.VisualStudio.Extensibility.Editor.Contracts": "17.14.243",
-          "Microsoft.VisualStudio.Extensibility.Framework": "17.14.2098",
-          "Microsoft.VisualStudio.ProjectSystem.Query": "17.13.60",
-          "Microsoft.VisualStudio.RpcContracts": "17.14.18",
-          "Microsoft.VisualStudio.Telemetry": "17.13.28",
-          "Microsoft.VisualStudio.Threading": "17.13.2",
-          "Microsoft.VisualStudio.Utilities": "17.13.39620",
-          "Microsoft.VisualStudio.Validation": "17.8.8",
-          "Nerdbank.Streams": "2.11.86",
-          "Newtonsoft.Json": "13.0.3",
-          "StreamJsonRpc": "2.21.62",
-          "System.IO.Pipelines": "8.0.0",
-          "System.Memory": "4.6.0",
-          "System.Runtime.CompilerServices.Unsafe": "6.1.0",
-          "System.Text.Json": "8.0.5",
-          "System.Threading.Tasks.Dataflow": "8.0.1"
+          "MessagePack": "2.5.307",
+          "MessagePack.Annotations": "2.5.307",
+          "Microsoft.Bcl.AsyncInterfaces": "10.0.14",
+          "Microsoft.Bcl.HashCode": "6.0.0",
+          "Microsoft.Extensions.DependencyInjection": "10.0.14",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.14",
+          "Microsoft.IO.Redist": "6.1.0",
+          "Microsoft.NET.StringTools": "18.7.1",
+          "Microsoft.ServiceHub.Analyzers": "4.11.220",
+          "Microsoft.ServiceHub.Framework": "4.11.220",
+          "Microsoft.VisualStudio.Composition": "18.9.99",
+          "Microsoft.VisualStudio.Composition.Analyzers": "18.9.99",
+          "Microsoft.VisualStudio.CoreUtility": "18.13.67",
+          "Microsoft.VisualStudio.Extensibility.Contracts": "18.13.1091",
+          "Microsoft.VisualStudio.Extensibility.Editor.Contracts": "18.13.67",
+          "Microsoft.VisualStudio.Extensibility.Framework": "18.13.1091",
+          "Microsoft.VisualStudio.ProjectSystem.Query": "18.13.43",
+          "Microsoft.VisualStudio.RemoteControl": "16.3.52",
+          "Microsoft.VisualStudio.RpcContracts": "18.13.1091",
+          "Microsoft.VisualStudio.Telemetry": "18.4.50",
+          "Microsoft.VisualStudio.Threading": "18.13.4",
+          "Microsoft.VisualStudio.Threading.Only": "18.13.4",
+          "Microsoft.VisualStudio.Utilities": "18.13.1091",
+          "Microsoft.VisualStudio.Utilities.Internal": "16.3.170",
+          "Microsoft.VisualStudio.Validation": "18.7.19",
+          "Microsoft.Win32.Registry": "5.0.0",
+          "Nerdbank.MessagePack": "1.3.88",
+          "Nerdbank.Streams": "2.13.16",
+          "Newtonsoft.Json": "13.0.4",
+          "PolyType": "1.4.1",
+          "StreamJsonRpc": "2.26.154",
+          "System.Buffers": "4.6.1",
+          "System.Collections.Immutable": "10.0.14",
+          "System.ComponentModel.Composition": "10.0.14",
+          "System.Composition": "10.0.14",
+          "System.Composition.AttributedModel": "10.0.14",
+          "System.Composition.Convention": "10.0.14",
+          "System.Composition.Hosting": "10.0.14",
+          "System.Composition.Runtime": "10.0.14",
+          "System.Composition.TypedParts": "10.0.14",
+          "System.Diagnostics.DiagnosticSource": "10.0.14",
+          "System.IO.Pipelines": "10.0.14",
+          "System.Memory": "4.6.3",
+          "System.Numerics.Vectors": "4.6.1",
+          "System.Reflection.Metadata": "10.0.14",
+          "System.Runtime.CompilerServices.Unsafe": "6.1.2",
+          "System.Security.AccessControl": "6.0.1",
+          "System.Security.Principal.Windows": "5.0.0",
+          "System.Text.Encodings.Web": "10.0.14",
+          "System.Text.Json": "10.0.14",
+          "System.Threading.Tasks.Dataflow": "10.0.14",
+          "System.Threading.Tasks.Extensions": "4.6.3",
+          "System.ValueTuple": "4.6.2"
         }
       },
       "Microsoft.VisualStudio.Extensibility.Contracts": {
         "type": "Transitive",
-        "resolved": "17.14.2098",
-        "contentHash": "V3fNABE4VNCCRnsqyrJBrYHL5Aebrn1kgvT9FBj7qOK+ot1ejtoViu0goPdLYqvOuVzkURNg7GTYTnT2KnFOfA==",
+        "resolved": "18.13.1091",
+        "contentHash": "sU+u8+l5yG6Ssr9telfGn6VLMcx33b9xFvb06oWjGeJTprJlR9wTdTU5wLbXUH3UvMGrxhxHaMQ77qQWIYodaA==",
         "dependencies": {
-          "Microsoft.VisualStudio.Validation": "17.8.8",
-          "Newtonsoft.Json": "13.0.3"
+          "Microsoft.VisualStudio.Validation": "18.7.19",
+          "Newtonsoft.Json": "13.0.4"
         }
       },
       "Microsoft.VisualStudio.Extensibility.Editor.Contracts": {
         "type": "Transitive",
-        "resolved": "17.14.275",
-        "contentHash": "ClZ9DCtrCPprKZqgeXSmQsH0ZvDUa/A/KfSgVw5whcdYCYFzWMMA1sYmmoGIXG+Vue5QegbhyThpU4oNY+ANxQ==",
+        "resolved": "18.13.67",
+        "contentHash": "lhAnisR3fhOONwTuazKBdchFVIek+OiUKy/AoKn4oSLuqt3KHg3SeUa9xOKN8G5po2JLSB9F22O30ilVFUAZlw==",
         "dependencies": {
-          "Microsoft.ServiceHub.Framework": "4.8.2",
-          "Microsoft.VisualStudio.Composition": "17.12.20",
-          "Microsoft.VisualStudio.RpcContracts": "17.13.7",
-          "Microsoft.VisualStudio.Threading": "17.13.2",
-          "Microsoft.VisualStudio.Threading.Analyzers": "17.13.2",
-          "Microsoft.VisualStudio.Validation": "17.8.8",
-          "StreamJsonRpc": "2.21.10",
-          "System.Collections.Immutable": "8.0.0",
-          "System.ComponentModel.Composition": "8.0.0"
+          "Microsoft.ServiceHub.Framework": "4.11.142",
+          "Microsoft.VisualStudio.Composition": "18.9.55",
+          "Microsoft.VisualStudio.CoreUtility": "18.13.67",
+          "Microsoft.VisualStudio.RpcContracts": "18.11.573",
+          "Microsoft.VisualStudio.Threading": "18.13.4",
+          "Microsoft.VisualStudio.Threading.Analyzers": "18.13.4",
+          "Microsoft.VisualStudio.Validation": "18.7.19",
+          "Nerdbank.MessagePack": "1.2.34",
+          "StreamJsonRpc": "2.26.98",
+          "System.Collections.Immutable": "10.0.10",
+          "System.ComponentModel.Composition": "10.0.10",
+          "System.Runtime.CompilerServices.Unsafe": "6.1.2"
         }
       },
       "Microsoft.VisualStudio.Extensibility.Framework": {
         "type": "Transitive",
-        "resolved": "17.14.2098",
-        "contentHash": "r5mw7uHr8pdyDL51QAoADlhDqTga0FITUHn/CGOjHWLNyeBzULlSiO8s6kikHIVNLh2TnrdeqLES14W6dWpKOQ==",
+        "resolved": "18.13.1091",
+        "contentHash": "6V9S2/Z2wy9bP9nblhAzpaBxx9OoB/7lG02KJKj3cUlZ/63bRfDqL/Aa/894/+Z6IjyE/0b/awC7gFJIFU8Mzg==",
         "dependencies": {
-          "MessagePack": "2.5.192",
-          "MessagePack.Annotations": "2.5.192",
-          "Microsoft.Extensions.DependencyInjection": "8.0.1",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
-          "Microsoft.ServiceHub.Framework": "4.8.47",
-          "Microsoft.VisualStudio.Extensibility.Contracts": "17.14.2098",
-          "Microsoft.VisualStudio.RpcContracts": "17.14.18",
-          "Microsoft.VisualStudio.Threading": "17.13.2",
-          "Microsoft.VisualStudio.Utilities": "17.13.39620",
-          "Microsoft.VisualStudio.Validation": "17.8.8",
-          "Nerdbank.Streams": "2.11.86",
-          "Newtonsoft.Json": "13.0.3",
-          "StreamJsonRpc": "2.21.62",
-          "System.IO.Pipelines": "8.0.0",
-          "System.Memory": "4.6.0",
-          "System.Runtime.CompilerServices.Unsafe": "6.1.0",
-          "System.Text.Json": "8.0.5",
-          "System.Threading.Tasks.Dataflow": "8.0.1"
+          "MessagePack": "2.5.307",
+          "MessagePack.Annotations": "2.5.307",
+          "Microsoft.Bcl.AsyncInterfaces": "10.0.14",
+          "Microsoft.Bcl.HashCode": "6.0.0",
+          "Microsoft.Extensions.DependencyInjection": "10.0.14",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.14",
+          "Microsoft.NET.StringTools": "18.7.1",
+          "Microsoft.ServiceHub.Analyzers": "4.11.220",
+          "Microsoft.ServiceHub.Framework": "4.11.220",
+          "Microsoft.VisualStudio.Composition": "18.9.99",
+          "Microsoft.VisualStudio.Composition.Analyzers": "18.9.99",
+          "Microsoft.VisualStudio.Extensibility.Contracts": "18.13.1091",
+          "Microsoft.VisualStudio.RpcContracts": "18.13.1091",
+          "Microsoft.VisualStudio.Threading": "18.13.4",
+          "Microsoft.VisualStudio.Threading.Only": "18.13.4",
+          "Microsoft.VisualStudio.Utilities": "18.13.1091",
+          "Microsoft.VisualStudio.Validation": "18.7.19",
+          "Microsoft.Win32.Registry": "5.0.0",
+          "Nerdbank.MessagePack": "1.3.88",
+          "Nerdbank.Streams": "2.13.16",
+          "Newtonsoft.Json": "13.0.4",
+          "PolyType": "1.4.1",
+          "StreamJsonRpc": "2.26.154",
+          "System.Buffers": "4.6.1",
+          "System.Collections.Immutable": "10.0.14",
+          "System.ComponentModel.Composition": "10.0.14",
+          "System.Composition": "10.0.14",
+          "System.Composition.AttributedModel": "10.0.14",
+          "System.Composition.Convention": "10.0.14",
+          "System.Composition.Hosting": "10.0.14",
+          "System.Composition.Runtime": "10.0.14",
+          "System.Composition.TypedParts": "10.0.14",
+          "System.Diagnostics.DiagnosticSource": "10.0.14",
+          "System.IO.Pipelines": "10.0.14",
+          "System.Memory": "4.6.3",
+          "System.Numerics.Vectors": "4.6.1",
+          "System.Reflection.Metadata": "10.0.14",
+          "System.Runtime.CompilerServices.Unsafe": "6.1.2",
+          "System.Security.AccessControl": "6.0.1",
+          "System.Security.Principal.Windows": "5.0.0",
+          "System.Text.Encodings.Web": "10.0.14",
+          "System.Text.Json": "10.0.14",
+          "System.Threading.Tasks.Dataflow": "10.0.14",
+          "System.Threading.Tasks.Extensions": "4.6.3",
+          "System.ValueTuple": "4.6.2"
         }
       },
       "Microsoft.VisualStudio.Imaging.Interop.14.0.DesignTime": {
         "type": "Transitive",
-        "resolved": "17.14.39777",
-        "contentHash": "sYlZ++xf/EDEmnTbwDxnsjDyhT0IGf3b9nkEECnkewtulyiLaDysNsXxK/pV9wRJL8GJAcfkNAMAxwG3UukXrg=="
+        "resolved": "18.7.968",
+        "contentHash": "dW/Gv/R2ClgB8f+0XuRlNlOUtO1wym/PbJIkWn89G1qm9B2K3dtD5o6Wh1Dd5Vf6VX2hmU+mn1J7bd8yQrau/A=="
       },
       "Microsoft.VisualStudio.ProjectSystem.Query": {
         "type": "Transitive",
-        "resolved": "17.14.145",
-        "contentHash": "Sx9iAxQZw3yIBKD5oy0AIkHV8257FqM+sG/6G9I/tuAk9REwmHjsqmFFzYQKyAKmgYMaslmof2Nr53FRJU2hHw==",
+        "resolved": "18.13.43",
+        "contentHash": "Fo1HoiWH8f/IqakDxKm4fmPC+rA3bpqzIccqGvIZ5Gw0D0eBMDz7NUKNYUbpCCPrpD2ffoYQNoqelYvKsoMyfg==",
         "dependencies": {
-          "MessagePack": "2.5.192",
-          "Microsoft.ServiceHub.Framework": "4.8.55",
-          "Microsoft.VisualStudio.Imaging.Interop.14.0.DesignTime": "17.14.39777",
+          "MessagePack": "2.5.301",
+          "Microsoft.ServiceHub.Framework": "4.10.99",
+          "Microsoft.VisualStudio.Composition": "18.9.13",
+          "Microsoft.VisualStudio.Imaging.Interop.14.0.DesignTime": "18.7.968",
+          "Nerdbank.MessagePack": "1.2.4",
           "Newtonsoft.Json": "13.0.3",
-          "System.ComponentModel.Composition": "8.0.0",
-          "System.Text.Json": "9.0.0"
+          "System.ComponentModel.Composition": "10.0.4",
+          "System.Text.Json": "10.0.4"
         }
       },
       "Microsoft.VisualStudio.RemoteControl": {
@@ -356,110 +423,119 @@
       },
       "Microsoft.VisualStudio.RpcContracts": {
         "type": "Transitive",
-        "resolved": "17.14.20",
-        "contentHash": "sAU2KIlghJ3jKnr80V3hGB8zE/n0+K6H6Zm3nN+8tcoLZMKtdt79UtiSTEy7p9XNrN0MHI1g42lurXpiX3FkPQ==",
+        "resolved": "18.13.1091",
+        "contentHash": "MLcvQlU0e4ZdKIaidW84VwSo4bcaMXJI9lfUQ2wix9/QId+XHonoW2sjwuKHcn9cC7IYpCaNGP2F3CZPepgPEQ==",
         "dependencies": {
-          "Microsoft.ServiceHub.Framework": "4.8.40",
-          "System.Text.Json": "8.0.5"
+          "MessagePack": "2.5.307",
+          "MessagePack.Annotations": "2.5.307",
+          "Microsoft.NET.StringTools": "18.7.1",
+          "Microsoft.ServiceHub.Analyzers": "4.11.220",
+          "Microsoft.ServiceHub.Framework": "4.11.220",
+          "Microsoft.VisualStudio.Composition": "18.9.99",
+          "Microsoft.VisualStudio.Composition.Analyzers": "18.9.99",
+          "Microsoft.VisualStudio.Threading.Only": "18.13.4",
+          "Microsoft.VisualStudio.Validation": "18.7.19",
+          "Nerdbank.MessagePack": "1.3.88",
+          "Nerdbank.Streams": "2.13.16",
+          "Newtonsoft.Json": "13.0.4",
+          "PolyType": "1.4.1",
+          "StreamJsonRpc": "2.26.154",
+          "System.Collections.Immutable": "10.0.14",
+          "System.ComponentModel.Composition": "10.0.14",
+          "System.Composition": "10.0.14",
+          "System.Composition.AttributedModel": "10.0.14",
+          "System.Composition.Convention": "10.0.14",
+          "System.Composition.Hosting": "10.0.14",
+          "System.Composition.Runtime": "10.0.14",
+          "System.Composition.TypedParts": "10.0.14",
+          "System.IO.Pipelines": "10.0.14",
+          "System.Text.Encodings.Web": "10.0.14",
+          "System.Text.Json": "10.0.14"
         }
       },
       "Microsoft.VisualStudio.Telemetry": {
         "type": "Transitive",
-        "resolved": "17.14.18",
-        "contentHash": "Sin23sZUAe2nvrpQd+AZpnZSo3M8ZFWbjCJgV2Va9q4Jf1PMz5yWkblASuuwX/JsFCd6YoVaspxol6ZJI2XLYg==",
+        "resolved": "18.4.50",
+        "contentHash": "kh9ucpok89XgCe9JcK9pePsFXgnaUcoCM/1SF1L7ZTCJjhLoeOkKrt2p/3JH7tHR5hOewmM5uVbW1uhyZ/DCXA==",
         "dependencies": {
-          "Microsoft.CSharp": "4.7.0",
           "Microsoft.VisualStudio.RemoteControl": "16.3.52",
           "Microsoft.VisualStudio.Utilities.Internal": "16.3.90",
-          "Microsoft.Win32.Registry": "5.0.0",
-          "Newtonsoft.Json": "13.0.3",
           "System.Diagnostics.PerformanceCounter": "7.0.0",
-          "System.Diagnostics.Tracing": "4.3.0",
-          "System.Management": "5.0.0",
-          "System.Memory": "4.5.4",
-          "System.Runtime.CompilerServices.Unsafe": "5.0.0",
-          "System.Security.Principal.Windows": "5.0.0"
+          "System.Management": "5.0.0"
         }
       },
       "Microsoft.VisualStudio.Threading": {
         "type": "Transitive",
-        "resolved": "17.14.15",
-        "contentHash": "1DrCusT3xNLSlaJg77BsUSAzrhjdZBAvvsS0PMzyPM+fGais6SnISOhqdZQop8VVMIBLsYm2gyF9W7THjgavwA==",
+        "resolved": "18.13.4",
+        "contentHash": "my7jHsbi+O2NldgDQyBOkx+f9QEmXQHytEmJLnaXRfqv2gBr4DcfuxUSwcGNx5h5U/nfK55TQIVeb2RWFBRs5Q==",
         "dependencies": {
-          "Microsoft.VisualStudio.Threading.Analyzers": "17.14.15",
-          "Microsoft.VisualStudio.Threading.Only": "17.14.15",
-          "Microsoft.VisualStudio.Validation": "17.8.8"
+          "Microsoft.VisualStudio.Threading.Analyzers": "18.13.4",
+          "Microsoft.VisualStudio.Threading.Only": "18.13.4",
+          "Microsoft.VisualStudio.Validation": "17.13.22"
         }
       },
       "Microsoft.VisualStudio.Threading.Analyzers": {
         "type": "Transitive",
-        "resolved": "17.14.15",
-        "contentHash": "mXQPJsbuUD2ydq4/ffd8h8tSOFCXec+2xJOVNCvXjuMOq/+5EKHq3D2m2MC2+nUaXeFMSt66VS/J4HdKBixgcw=="
+        "resolved": "18.13.4",
+        "contentHash": "R/EkzNp9FRxDC5m81PVtytvlXgy04CKEv6YL4gvcooK1/UcfFfMyN6dec27O4kcmRc7dhooZZ2jkRsE2Ajv9uw=="
       },
       "Microsoft.VisualStudio.Threading.Only": {
         "type": "Transitive",
-        "resolved": "17.14.15",
-        "contentHash": "NqONyw1RXyj9P3k5e1uU2k9kc1ptwuU5NJQzG+MPq7vQVHUzBY8HLuJf/N2Rw5H/myD96CVxziDxmjawPuzntw==",
+        "resolved": "18.13.4",
+        "contentHash": "2SKrtrRZ45LeztBA2xmIJ7IVo3/vz7ULDjKniCMv0O+SVyNdpGJMapOD8BtHDEPQTyqx8kGmT5cDmk4SANQ2yg==",
         "dependencies": {
-          "Microsoft.VisualStudio.Validation": "17.8.8"
+          "Microsoft.VisualStudio.Validation": "17.13.22"
         }
       },
       "Microsoft.VisualStudio.Utilities": {
         "type": "Transitive",
-        "resolved": "17.13.39620",
-        "contentHash": "3lNqxaJMTMhez5U20Q1OewGrIBfm3RJFfGAtLwZFFbDJaIXlpY0p+B3b+5w2RnTzRb5CB54XGaGuMMbXrPfQyA==",
+        "resolved": "18.13.1091",
+        "contentHash": "eY9sZsUs42xn6wmQBsapH/7VV9R2LQZMZSUonMN009w/B35nzaULQekbGbRYKGWICyUS7hro13AGswhAcvRPfw==",
         "dependencies": {
-          "MessagePack": "2.5.192",
-          "MessagePack.Annotations": "2.5.192",
-          "Microsoft.NET.StringTools": "17.13.1",
-          "Microsoft.ServiceHub.Framework": "4.8.2",
-          "Microsoft.ServiceHub.Resources": "4.5.2030",
-          "Microsoft.VisualStudio.Composition": "17.12.20",
-          "Microsoft.VisualStudio.Composition.Analyzers": "17.12.20",
+          "MessagePack": "2.5.307",
+          "MessagePack.Annotations": "2.5.307",
+          "Microsoft.NET.StringTools": "18.7.1",
+          "Microsoft.ServiceHub.Framework": "4.11.220",
+          "Microsoft.VisualStudio.Composition": "18.9.99",
+          "Microsoft.VisualStudio.Composition.Analyzers": "18.9.99",
           "Microsoft.VisualStudio.RemoteControl": "16.3.52",
-          "Microsoft.VisualStudio.RpcContracts": "17.13.7",
-          "Microsoft.VisualStudio.Telemetry": "17.13.28",
-          "Microsoft.VisualStudio.Threading": "17.13.2",
-          "Microsoft.VisualStudio.Threading.Analyzers": "17.13.2",
-          "Microsoft.VisualStudio.Utilities.Internal": "16.3.90",
-          "Microsoft.VisualStudio.Validation": "17.8.8",
-          "Microsoft.Win32.Registry": "5.0.0",
-          "Nerdbank.Streams": "2.11.79",
-          "Newtonsoft.Json": "13.0.3",
-          "StreamJsonRpc": "2.21.10",
-          "System.Collections.Immutable": "8.0.0",
-          "System.ComponentModel.Composition": "8.0.0",
-          "System.Composition": "8.0.0",
-          "System.Composition.AttributedModel": "8.0.0",
-          "System.Composition.Convention": "8.0.0",
-          "System.Composition.Hosting": "8.0.0",
-          "System.Composition.Runtime": "8.0.0",
-          "System.Composition.TypedParts": "8.0.0",
-          "System.Drawing.Common": "8.0.8",
-          "System.IO.FileSystem.AccessControl": "5.0.0",
-          "System.IO.Pipelines": "8.0.0",
-          "System.Memory": "4.5.5",
-          "System.Runtime.CompilerServices.Unsafe": "6.0.0",
-          "System.Security.AccessControl": "6.0.0",
-          "System.Security.Cryptography.ProtectedData": "8.0.0",
-          "System.Security.Principal.Windows": "5.0.0",
-          "System.Text.Json": "8.0.5",
-          "System.Threading.AccessControl": "8.0.0",
-          "System.Threading.Tasks.Dataflow": "8.0.0"
+          "Microsoft.VisualStudio.RpcContracts": "18.13.1091",
+          "Microsoft.VisualStudio.Telemetry": "18.4.50",
+          "Microsoft.VisualStudio.Threading.Analyzers": "18.13.4",
+          "Microsoft.VisualStudio.Threading.Only": "18.13.4",
+          "Microsoft.VisualStudio.Utilities.Internal": "16.3.170",
+          "Microsoft.VisualStudio.Validation": "18.7.19",
+          "Nerdbank.MessagePack": "1.3.88",
+          "Nerdbank.Streams": "2.13.16",
+          "Newtonsoft.Json": "13.0.4",
+          "PolyType": "1.4.1",
+          "StreamJsonRpc": "2.26.154",
+          "System.Collections.Immutable": "10.0.14",
+          "System.ComponentModel.Composition": "10.0.14",
+          "System.Composition": "10.0.14",
+          "System.Composition.AttributedModel": "10.0.14",
+          "System.Composition.Convention": "10.0.14",
+          "System.Composition.Hosting": "10.0.14",
+          "System.Composition.Runtime": "10.0.14",
+          "System.Composition.TypedParts": "10.0.14",
+          "System.IO.Pipelines": "10.0.14",
+          "System.Text.Encodings.Web": "10.0.14",
+          "System.Text.Json": "10.0.14"
         }
       },
       "Microsoft.VisualStudio.Utilities.Internal": {
         "type": "Transitive",
-        "resolved": "16.3.90",
-        "contentHash": "joWRXcBhOAzEaBfgV4OHa++VESjShwUGB0kqy7vdEiJg08wXpxYt9afQDEwiwy8XGKPKabByYXA+CGMLxYo/TQ==",
+        "resolved": "16.3.170",
+        "contentHash": "4QpSWP2DyzKj7RYx9KEDBVp8Fr6826odoL28bcSHCG9KupVdqN3ka3neQtXbOrNKTrgdCpR2rqn+ixygIBkX0w==",
         "dependencies": {
-          "Microsoft.Win32.Registry": "4.5.0"
+          "Microsoft.Win32.Registry": "4.5.0",
+          "System.Memory": "4.5.5"
         }
       },
       "Microsoft.VisualStudio.Validation": {
         "type": "Transitive",
-        "resolved": "17.8.8",
-        "contentHash": "rWXThIpyQd4YIXghNkiv2+VLvzS+MCMKVRDR0GAMlflsdo+YcAN2g2r5U1Ah98OFjQMRexTFtXQQ2LkajxZi3g=="
+        "resolved": "18.7.19",
+        "contentHash": "ZaICLLwt3batBvLfAkoko8/7GHQz8AiZfArOkAWPzmK7F3KcWhiycfgt8/61KYgRp1DlMuu8O+gjj7JhPwqK/A=="
       },
       "Microsoft.Win32.Registry": {
         "type": "Transitive",
@@ -472,13 +548,23 @@
       },
       "Microsoft.Win32.SystemEvents": {
         "type": "Transitive",
-        "resolved": "8.0.0",
-        "contentHash": "9opKRyOKMCi2xJ7Bj7kxtZ1r9vbzosMvRrdEhVhDz8j8MoBGgB+WmC94yH839NPH+BclAjtQ/pyagvi/8gDLkw=="
+        "resolved": "7.0.0",
+        "contentHash": "2nXPrhdAyAzir0gLl8Yy8S5Mnm/uBSQQA7jEsILOS1MTyS7DbmV1NgViMtvV1sfCD1ebITpNwb1NIinKeJgUVQ=="
+      },
+      "Nerdbank.MessagePack": {
+        "type": "Transitive",
+        "resolved": "1.3.88",
+        "contentHash": "gUsiRGa3ENHt/AR78Z1EbUhRf3jpz+pHd8m9/T+0Fb3mN0eLApShos0I0bTwYofLAsBSKIUI7QU74eXgqSuUzQ==",
+        "dependencies": {
+          "Microsoft.VisualStudio.Validation": "17.13.22",
+          "PolyType": "1.4.1",
+          "System.IO.Pipelines": "8.0.0"
+        }
       },
       "Nerdbank.Streams": {
         "type": "Transitive",
-        "resolved": "2.12.87",
-        "contentHash": "oDKOeKZ865I5X8qmU3IXMyrAnssYEiYWTobPGdrqubN3RtTzEHIv+D6fwhdcfrdhPJzHjCkK/ORztR/IsnmA6g==",
+        "resolved": "2.13.16",
+        "contentHash": "GjifQ5M4IpQWjGNNbIrsj8M/M7ESb2328OeoGeqxk5rOJiuaAJ5zFc6CyqB+5UWKr1KEGK23hKoxA+z1gooAKA==",
         "dependencies": {
           "Microsoft.VisualStudio.Threading.Only": "17.13.61",
           "Microsoft.VisualStudio.Validation": "17.8.8",
@@ -487,26 +573,32 @@
       },
       "Newtonsoft.Json": {
         "type": "Transitive",
-        "resolved": "13.0.3",
-        "contentHash": "HrC5BXdl00IP9zeV+0Z848QWPAoCr9P3bDEZguI+gkLcBKAOxix/tLEAAHC+UvDNPv4a2d18lOReHMOagPa+zQ=="
+        "resolved": "13.0.4",
+        "contentHash": "pdgNNMai3zv51W5aq268sujXUyx7SNdE2bj1wZcWjAQrKMFZV260lbqYop1d2GM67JI1huLRwxo9ZqnfF/lC6A=="
+      },
+      "PolyType": {
+        "type": "Transitive",
+        "resolved": "1.4.1",
+        "contentHash": "pWxJ5tNPtwZx0GzKRqvGbSZ7EwBgM0DjUyOSg2/iQ9pn5XhvmeWZfIj3SBs36hpS89oGoRqmjjA+3+Qekbisyw=="
       },
       "StreamJsonRpc": {
         "type": "Transitive",
-        "resolved": "2.22.23",
-        "contentHash": "Ahq6uUFPnU9alny5h4agyX74th3PRq3NQCRNaDOqWcx20WT06mH/wENSk5IbHDc8BmfreQVEIBx5IXLBbsLFIA==",
+        "resolved": "2.26.154",
+        "contentHash": "34vNevSUSTdtTpXlphL645DYVYLfoICevqvDDytZtzhvfj+hSlc9tFqs8peLrrqpe9tkP+FPb9uqHcOKcQlmZA==",
         "dependencies": {
-          "MessagePack": "2.5.192",
-          "Microsoft.VisualStudio.Threading.Only": "17.13.61",
-          "Microsoft.VisualStudio.Validation": "17.8.8",
-          "Nerdbank.Streams": "2.12.87",
-          "Newtonsoft.Json": "13.0.3",
-          "System.IO.Pipelines": "8.0.0"
+          "MessagePack": "2.5.307",
+          "Microsoft.VisualStudio.Threading.Only": "18.7.23",
+          "Microsoft.VisualStudio.Validation": "17.13.22",
+          "Nerdbank.MessagePack": "1.3.88",
+          "Nerdbank.Streams": "2.13.16",
+          "Newtonsoft.Json": "13.0.4",
+          "System.IO.Pipelines": "10.0.10"
         }
       },
       "System.Buffers": {
         "type": "Transitive",
-        "resolved": "4.6.0",
-        "contentHash": "lN6tZi7Q46zFzAbRYXTIvfXcyvQQgxnY7Xm6C6xQ9784dEL1amjM6S6Iw4ZpsvesAKnRVsM4scrDQaDqSClkjA=="
+        "resolved": "4.6.1",
+        "contentHash": "N8GXpmiLMtljq7gwvyS+1QvKT/W2J8sNAvx+HVg4NGmsG/H+2k/y9QI23auLJRterrzCiDH+IWAw4V/GPwsMlw=="
       },
       "System.CodeDom": {
         "type": "Transitive",
@@ -515,60 +607,60 @@
       },
       "System.Collections.Immutable": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "QhkXUl2gNrQtvPmtBTQHb0YsUrDiDQ2QS09YbtTTiSjGcf7NBqtYbrG/BE06zcBPCKEwQGzIv13IVdXNOSub2w=="
+        "resolved": "10.0.14",
+        "contentHash": "7kqcjP+kmcr4zaPDi+VjaImd8ESFGGPYbr9wJo5ddRrtX9JQ9p2DJlUBBvdjJmeC0KBZxYi6L5UIKcXlaq/FDw=="
       },
       "System.ComponentModel.Composition": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "HwA28KOsRUSN2Hiei4RvXKDeMlmQe/E6WemYDWY8Iv4AYFS04obS6rDVCE4UNDbc3bsa1Cg9tJ5Dko3T0eDjyA=="
+        "resolved": "10.0.14",
+        "contentHash": "+xDbORa9mdvbdLnDvRov5A2orSCjs1l/wsKA45G3ubwZZKOkzhxvxlC6vtVAk4oQd2DlO2jaK1UygkIRHqbINQ=="
       },
       "System.Composition": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "3Djj70fFTraOarSKmRnmRy/zm4YurICm+kiCtI0dYRqGJnLX6nJ+G3WYuFJ173cAPax/gh96REcbNiVqcrypFQ==",
+        "resolved": "10.0.14",
+        "contentHash": "dbUXHpzuyMDuS7n7M8x35NgB4dBlhlTrkoWnY9uFU/87XCRnRs5Tco/8QPH1kALL+aouADkBku9ggieFqjLMpQ==",
         "dependencies": {
-          "System.Composition.AttributedModel": "9.0.0",
-          "System.Composition.Convention": "9.0.0",
-          "System.Composition.Hosting": "9.0.0",
-          "System.Composition.Runtime": "9.0.0",
-          "System.Composition.TypedParts": "9.0.0"
+          "System.Composition.AttributedModel": "10.0.14",
+          "System.Composition.Convention": "10.0.14",
+          "System.Composition.Hosting": "10.0.14",
+          "System.Composition.Runtime": "10.0.14",
+          "System.Composition.TypedParts": "10.0.14"
         }
       },
       "System.Composition.AttributedModel": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "iri00l/zIX9g4lHMY+Nz0qV1n40+jFYAmgsaiNn16xvt2RDwlqByNG4wgblagnDYxm3YSQQ0jLlC/7Xlk9CzyA=="
+        "resolved": "10.0.14",
+        "contentHash": "4Ncs1bXuDV7LCCN0Vpy6zgltYnxleYbaB4LpfPjAT3WJZhle84nUlEW/bhNYtH03ZyULEaOY4s7B+oySLMkj+Q=="
       },
       "System.Composition.Convention": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "+vuqVP6xpi582XIjJi6OCsIxuoTZfR0M7WWufk3uGDeCl3wGW6KnpylUJ3iiXdPByPE0vR5TjJgR6hDLez4FQg==",
+        "resolved": "10.0.14",
+        "contentHash": "B77/S9rJIu2LvwJZavuXVFa8kTWyu1YYTQ8tjRWZBiF5EYXr3az6BJ6z2a2WLW5dL05rctp3HxuY4Yg+7sjtXw==",
         "dependencies": {
-          "System.Composition.AttributedModel": "9.0.0"
+          "System.Composition.AttributedModel": "10.0.14"
         }
       },
       "System.Composition.Hosting": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "OFqSeFeJYr7kHxDfaViGM1ymk7d4JxK//VSoNF9Ux0gpqkLsauDZpu89kTHHNdCWfSljbFcvAafGyBoY094btQ==",
+        "resolved": "10.0.14",
+        "contentHash": "sSMaKTvh/JfCCsy7ISJYo8gvSW77vwULQRxoPNiqmSs96rmf/bIBRG9CZMjkytuL2qYE7OnMDwtfgIl/5OG8Bw==",
         "dependencies": {
-          "System.Composition.Runtime": "9.0.0"
+          "System.Composition.Runtime": "10.0.14"
         }
       },
       "System.Composition.Runtime": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "w1HOlQY1zsOWYussjFGZCEYF2UZXgvoYnS94NIu2CBnAGMbXFAX8PY8c92KwUItPmowal68jnVLBCzdrWLeEKA=="
+        "resolved": "10.0.14",
+        "contentHash": "S5LSH51xDENJc12O4ZtMdZnzv5OFFuCX8foc0km6GJX1zsw4Ky7Sy49rMl1M//j6VcRjNl6eyNwv+766Xsinvw=="
       },
       "System.Composition.TypedParts": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "aRZlojCCGEHDKqh43jaDgaVpYETsgd7Nx4g1zwLKMtv4iTo0627715ajEFNpEEBTgLmvZuv8K0EVxc3sM4NWJA==",
+        "resolved": "10.0.14",
+        "contentHash": "N5QHxqn64lgUr4HwEegh673B6/9lVHFd3tA1bGdoBzEqya71Iuyr35gWI2Qa/hejTLeqo9Nm+5tKaSdNeWEdag==",
         "dependencies": {
-          "System.Composition.AttributedModel": "9.0.0",
-          "System.Composition.Hosting": "9.0.0",
-          "System.Composition.Runtime": "9.0.0"
+          "System.Composition.AttributedModel": "10.0.14",
+          "System.Composition.Hosting": "10.0.14",
+          "System.Composition.Runtime": "10.0.14"
         }
       },
       "System.Configuration.ConfigurationManager": {
@@ -583,8 +675,8 @@
       },
       "System.Diagnostics.DiagnosticSource": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "ddppcFpnbohLWdYKr/ZeLZHmmI+DXFgZ3Snq+/E7SwcdW4UnvxmaugkwGywvGVWkHPGCSZjCP+MLzu23AL5SDw=="
+        "resolved": "10.0.14",
+        "contentHash": "9rC+iZCotdVntRirhuf+pjW1kmeJCsdLIkSBuLdYGX8PY483gnQXbLa4BG6PVilhPD52uv0RycuwkuOJFyw0tw=="
       },
       "System.Diagnostics.EventLog": {
         "type": "Transitive",
@@ -599,22 +691,12 @@
           "System.Configuration.ConfigurationManager": "7.0.0"
         }
       },
-      "System.Diagnostics.Tracing": {
-        "type": "Transitive",
-        "resolved": "4.3.0",
-        "contentHash": "rswfv0f/Cqkh78rA5S8eN8Neocz234+emGCtTF3lxPY96F+mmmUen6tbn0glN6PMvlKQb9bPAY5e9u7fgPTkKw==",
-        "dependencies": {
-          "Microsoft.NETCore.Platforms": "1.1.0",
-          "Microsoft.NETCore.Targets": "1.1.0",
-          "System.Runtime": "4.3.0"
-        }
-      },
       "System.Drawing.Common": {
         "type": "Transitive",
-        "resolved": "8.0.8",
-        "contentHash": "4ZM1wvLjz9nVVExsfPAaSl/qOvU+QNedJL5rQ+2Wbow+iGeyO0e7XN07707rMBgaffEeeLrCZBwC0oHUuvRdPw==",
+        "resolved": "7.0.0",
+        "contentHash": "KIX+oBU38pxkKPxvLcLfIkOV5Ien8ReN78wro7OF5/erwcmortzeFx+iBswlh2Vz6gVne0khocQudGwaO1Ey6A==",
         "dependencies": {
-          "Microsoft.Win32.SystemEvents": "8.0.0"
+          "Microsoft.Win32.SystemEvents": "7.0.0"
         }
       },
       "System.IO.FileSystem.AccessControl": {
@@ -628,8 +710,8 @@
       },
       "System.IO.Pipelines": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "eA3cinogwaNB4jdjQHOP3Z3EuyiDII7MT35jgtnsA4vkn0LUrrSHsU0nzHTzFzmaFYeKV7MYyMxOocFzsBHpTw=="
+        "resolved": "10.0.14",
+        "contentHash": "pLVClkIC4XfXhcOQXNtNDJl5LYJOS4XAQAdzbqF8rj6sk2zdXO/5uikBsZqgqnAAb07z9Fmtu0sMj3TwEiBtIw=="
       },
       "System.Management": {
         "type": "Transitive",
@@ -643,45 +725,36 @@
       },
       "System.Memory": {
         "type": "Transitive",
-        "resolved": "4.6.0",
-        "contentHash": "OEkbBQoklHngJ8UD8ez2AERSk2g+/qpAaSWWCBFbpH727HxDq5ydVkuncBaKcKfwRqXGWx64dS6G1SUScMsitg=="
+        "resolved": "4.6.3",
+        "contentHash": "qdcDOgnFZY40+Q9876JUHnlHu7bosOHX8XISRoH94fwk6hgaeQGSgfZd8srWRZNt5bV9ZW2TljcegDNxsf+96A=="
       },
       "System.Numerics.Vectors": {
         "type": "Transitive",
-        "resolved": "4.6.0",
-        "contentHash": "t+SoieZsRuEyiw/J+qXUbolyO219tKQQI0+2/YI+Qv7YdGValA6WiuokrNKqjrTNsy5ABWU11bdKOzUdheteXg=="
+        "resolved": "4.6.1",
+        "contentHash": "sQxefTnhagrhoq2ReR0D/6K0zJcr9Hrd6kikeXsA1I8kOCboTavcUC4r7TSfpKFeE163uMuxZcyfO1mGO3EN8Q=="
       },
       "System.Reflection.Metadata": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "ANiqLu3DxW9kol/hMmTWbt3414t9ftdIuiIU7j80okq2YzAueo120M442xk1kDJWtmZTqWQn7wHDvMRipVOEOQ==",
+        "resolved": "10.0.14",
+        "contentHash": "FdxZ2h1tgX+np5HKupjYCdiq+OqEwX9EV9Qm6ajY0VQ0EOCuRHQAlx6OOitoRRNQncieWUjWDyi193tfl/7xGA==",
         "dependencies": {
-          "System.Collections.Immutable": "9.0.0"
-        }
-      },
-      "System.Runtime": {
-        "type": "Transitive",
-        "resolved": "4.3.0",
-        "contentHash": "JufQi0vPQ0xGnAczR13AUFglDyVYt4Kqnz1AZaiKZ5+GICq0/1MH/mO/eAJHt/mHW1zjKBJd7kV26SrxddAhiw==",
-        "dependencies": {
-          "Microsoft.NETCore.Platforms": "1.1.0",
-          "Microsoft.NETCore.Targets": "1.1.0"
+          "System.Collections.Immutable": "10.0.14"
         }
       },
       "System.Runtime.CompilerServices.Unsafe": {
         "type": "Transitive",
-        "resolved": "6.1.0",
-        "contentHash": "5o/HZxx6RVqYlhKSq8/zronDkALJZUT2Vz0hx43f0gwe8mwlM0y2nYlqdBwLMzr262Bwvpikeb/yEwkAa5PADg=="
+        "resolved": "6.1.2",
+        "contentHash": "2hBr6zdbIBTDE3EhK7NSVNdX58uTK6iHW/P/Axmm9sl1xoGSLqDvMtpecn226TNwHByFokYwJmt/aQQNlO5CRw=="
       },
       "System.Security.AccessControl": {
         "type": "Transitive",
-        "resolved": "6.0.0",
-        "contentHash": "AUADIc0LIEQe7MzC+I0cl0rAT8RrTAKFHl53yHjEUzNVIaUlhFY11vc2ebiVJzVBuOzun6F7FBA+8KAbGTTedQ=="
+        "resolved": "6.0.1",
+        "contentHash": "IQ4NXP/B3Ayzvw0rDQzVTYsCKyy0Jp9KI6aYcK7UnGVlR9+Awz++TIPCQtPYfLJfOpm8ajowMR09V7quD3sEHw=="
       },
       "System.Security.Cryptography.ProtectedData": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "CJW+x/F6fmRQ7N6K8paasTw9PDZp4t7G76UjGNlSDgoHPF0h08vTzLYbLZpOLEJSg35d5wy2jCXGo84EN05DpQ=="
+        "resolved": "7.0.0",
+        "contentHash": "xSPiLNlHT6wAHtugASbKAJwV5GVqQK351crnILAucUioFqqieDN79evO1rku1ckt/GfjIn+b17UaSskoY03JuA=="
       },
       "System.Security.Permissions": {
         "type": "Transitive",
@@ -698,32 +771,32 @@
       },
       "System.Text.Encodings.Web": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "e2hMgAErLbKyUUwt18qSBf9T5Y+SFAL3ZedM8fLupkVj8Rj2PZ9oxQ37XX2LF8fTO1wNIxvKpihD7Of7D/NxZw=="
+        "resolved": "10.0.14",
+        "contentHash": "+aDpFLtsHyft9ZVx9pZQ9MILqwrr8LK1te1L39VMKQYhoYDbs+RUqBhCT3Zydb5ymi2Buo4Cn+3Wi208IxD6rw=="
       },
       "System.Text.Json": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "js7+qAu/9mQvnhA4EfGMZNEzXtJCDxgkgj8ohuxq/Qxv+R56G+ljefhiJHOxTNiw54q8vmABCWUwkMulNdlZ4A==",
+        "resolved": "10.0.14",
+        "contentHash": "JSSLGJTJJDvS76VnLdY1X289rFcHuYApk7QGw0hCoP5wVR1mk7BvJbOYxQLXq4x1qK/Ml9OHa/AKaAbBVCfSSQ==",
         "dependencies": {
-          "System.IO.Pipelines": "9.0.0",
-          "System.Text.Encodings.Web": "9.0.0"
+          "System.IO.Pipelines": "10.0.14",
+          "System.Text.Encodings.Web": "10.0.14"
         }
-      },
-      "System.Threading.AccessControl": {
-        "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "s4T+FkDeNa/r1wS8R2ejuq7KgZb4VLwnJUtcVqORvdqBc7cEYltcK2o08qECMQNHbnMyZMpOmHE9BhMe2qljdA=="
       },
       "System.Threading.Tasks.Dataflow": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "S+y+QuBJNcqOvoFK+rFcZZuQDlD2E4lImKW9/g3E0l7YT2uo4oin9amAn398eGt/xFBYNNSt5O77Dbc38XGfBw=="
+        "resolved": "10.0.14",
+        "contentHash": "A6rqHTnllof0lZgEUpWQatx6yVxhT/x3bMWChNz5mmn0LuLqRsUQct8WFwUdUlv0xY3b4Tmby2aksTH0IcKbtg=="
       },
       "System.Threading.Tasks.Extensions": {
         "type": "Transitive",
-        "resolved": "4.6.0",
-        "contentHash": "I5G6Y8jb0xRtGUC9Lahy7FUvlYlnGMMkbuKAQBy8Jb7Y6Yn8OlBEiUOY0PqZ0hy6Ua8poVA1ui1tAIiXNxGdsg=="
+        "resolved": "4.6.3",
+        "contentHash": "7sCiwilJLYbTZELaKnc7RecBBXWXA+xMLQWZKWawBxYjp6DBlSE3v9/UcvKBvr1vv2tTOhipiogM8rRmxlhrVA=="
+      },
+      "System.ValueTuple": {
+        "type": "Transitive",
+        "resolved": "4.6.2",
+        "contentHash": "yQgmjfFximrNm9LIV3mL6T5MzjeC+epeE5rl4hXxAlYmxby7RM1dPSkIKXk9HNkl6G54h2JHOmLD46+Pey+IRg=="
       },
       "System.Windows.Extensions": {
         "type": "Transitive",
